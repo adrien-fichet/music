@@ -347,6 +347,7 @@ const data_1950s: MusicalPiece[] = [
   { title: "Les Sabots d'Hélène", artist: "Georges Brassens", year: 1954, fr: true, listened: true, genre: "chanson" },
   { title: "Blue Monk", artist: "Thelonious Monk", year: 1954, genre: "jazz", standard: true, listened: true },
   { title: "Le marteau sans maître", artist: "Pierre Boulez", year: 1954, genre: "classical", fr: true },
+  { title: "A Night At Birdland, Vol 1-3", artist: "The Art Blakey Quintet", year: 1954, genre: "jazz", live: true },
 
   { title: "In the Wee Small Hours", artist: "Frank Sinatra", year: 1955, listened: true, stars: 1, genre: "jazz" },
   { title: "Study in Brown", artist: "Clifford Brown and Max Roach", year: 1955, genre: "jazz" },
@@ -825,6 +826,7 @@ const data_1960s: MusicalPiece[] = [
   { title: "Les Jerks électroniques de la Messe pour le temps présent et musiques concrètes pour Maurice Béjart", artist: "Pierre Henry, Michel Colombier", year: 1967, fr: true },
   { title: "Le Téléphon", artist: "Nino Ferrer", year: 1967, single: true, fr: true, genre: "chanson" },
   { title: "The Jungle Book OST", artist: "George Bruns, Terry Gilkyson, the Sherman Brothers", year: 1967, genre: "jazz", listened: true },
+  { title: "Alligator Bogaloo", artist: "Lou Donaldson", year: 1967, genre: "jazz" },
 
   { title: "Lady Soul", artist: "Aretha Franklin", year: 1968, listened: true, stars: 1, genre: "soul", comment: '"Chain of Fools", "Groovin", "(You Make Me Feel Like) A Natural Woman"' },
   { title: "New York Is Now!", artist: "Ornette Coleman", year: 1968, genre: "jazz" },
@@ -1374,6 +1376,7 @@ const data_1970s: MusicalPiece[] = [
   { title: "Under The Influence of...", artist: "Love Unlimited", year: 1973, comment: `"Love's Theme"` },
   { title: "Glitter", artist: "Gary Glitter", year: 1973 },
   { title: "In a Glass House", artist: "Gentle Giant", year: 1973 },
+  { title: "Coffy OST", artist: "Roy Ayers", year: 1973 },
 
   { title: "Pretzel Logic", artist: "Steely Dan", year: 1974, listened: true, fav: true, stars: 1, genre: "rock", comment: `"Rikki Don't Lose That Number", "Night By Night", "Any Major Dude Will Tell You"` },
   { title: "Red", artist: "King Crimson", year: 1974, listened: true, genre: "rock" },
@@ -1929,6 +1932,7 @@ const data_1970s: MusicalPiece[] = [
   { title: "La Rue, l'Ecole, le Square", artist: "Anne Sylvestre", year: 1979, fr: true, genre: "chanson", listened: true },
   { title: "Only the Wild Survive", artist: "Wild Cherry", year: 1979 },
   { title: "20 Jazz Funk Greats", artist: "Throbbing Gristle", year: 1979, comment: 'Beachy Head album cover' },
+  { title: "No Stranger To Love", artist: "Roy Ayers", year: 1979 },
 ];
 
 const data_1980s: MusicalPiece[] = [
@@ -2816,6 +2820,7 @@ const data_1990s: MusicalPiece[] = [
   { title: "Meltdown", artist: "Vinnie Moore", year: 1991 },
   { title: "A Little Ain't Enough", artist: "David Lee Roth", year: 1991 },
   { title: "Frequencies", artist: "LFO", year: 1991, genre: "electro" },
+  { title: "Road To Freedom", artist: "Young Disciples", year: 1991 },
 
   { title: "Tostaky", artist: "Noir Désir", year: 1992, fr: true, genre: "rock", comment: '"Here It Comes Slowly", "Ici Paris", "Oublié" (end drum sample), "One Trip One Noise", "Tostaky (Le continent)", "Marlène", "Lolita nie en bloc"', listened: true, stars: 4, fav: true, perso: true },
   { title: "Reel to Reel", artist: "Grand Puba", year: 1992, listened: true, genre: "rap" },
@@ -3288,7 +3293,7 @@ const data_1990s: MusicalPiece[] = [
   { title: "Habana", artist: "Roy Hargrove's Crisol", year: 1997, genre: "jazz" },
   { title: "Chiastic Slide", artist: "Autechre", year: 1997, genre: "electro", listened: true, meh: true },
   { title: "Castlevania: Symphony of the Night OST", artist: "Michiru Yamane", year: 1997, genre: "vgm", stars: 3, fav: true, listened: true },
-  { title: "Around the Fur", artist: "Deftones", year: 1997 },
+  { title: "Around the Fur", artist: "Deftones", year: 1997, listened: true, genre: "metal" },
   { title: "Live at the Olympia '96", artist: "Deep Purple", year: 1997, live: true },
   { title: "Shelter", artist: "The Brand New Heavies", year: 1997 },
   { title: "Biomechanik", artist: "Manu le malin", year: 1997, fr: true },
@@ -4255,7 +4260,7 @@ const data_2000s: MusicalPiece[] = [
   { title: "Who Needs Actions When You Got Words", artist: "Plan B", year: 2006, listened: true, genre: "rap" },
   { title: "Epiphanie", artist: "Para One", year: 2006, fr: true, listened: true, genre: "electro" },
   { title: "Moskau Barrell Roll", artist: "necrosaro", year: 2006, listened: true, genre: "meme" },
-  { title: "Crime Slunk Scene", artist: "Buckethead", year: 2006, comment: '"Soothsayer"' },
+  { title: "Crime Slunk Scene", artist: "Buckethead", year: 2006, comment: '"Soothsayer"', listened: true, genre: "metal" },
   { title: "10,000 Days", artist: "Tool", year: 2006, listened: true, genre: "metal", stars: 2, fav: true },
   { title: "The Only Constant", artist: "Snarky Puppy", year: 2006, genre: "jazz", listened: true },
   { title: "Soul Jazz Express", artist: "Soul Jazz Express", year: 2006, listened: true, genre: "funk", stars: 1, fav: true },
