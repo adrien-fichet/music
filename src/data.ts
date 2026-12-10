@@ -145,6 +145,8 @@ const data_lt_1940: MusicalPiece[] = [
   { title: 'Symphonie n° 9 "du Nouveau Monde", op. 95', artist: "Dvorak", year: 1893, fav: true, listened: true, genre: "classical" },
   { title: "Dolly, op. 56", artist: "Fauré", year: 1893, fr: true },
   { title: "Méditation de Thaïs", artist: "Massenet", year: 1894, fr: true, listened: true, genre: "classical" },
+  { title: "Quatuor à cordes n° 1 en sol majeur, op. 2", artist: "Gretchaninov", year: 1894, genre: "classical" },
+  { title: "Symphony n° 1 en si mineur, op. 6", artist: "Gretchaninov", year: 1894, genre: "classical" },
   { title: "Prélude à l'après-midi d'un faune", artist: "Debussy", year: 1894, fr: true, listened: true, genre: "classical" },
   { title: "Concerto pour violoncelle, op. 104", artist: "Dvorak", year: 1895 },
   { title: "Symphonie n° 2 en ut mineur, Résurrection", artist: "Mahler", year: 1895 },
@@ -2358,7 +2360,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "Into the Groove", artist: "Madonna", year: 1985, single: true, genre: "pop", listened: true },
   { title: "La Bamba Triste", artist: "Pierre Billon", year: 1985, fr: true, genre: "meme", listened: true },
   { title: "Don't You (Forget About Me)", artist: "Simple Minds", year: 1985, single: true, comment: '"The Breakfast Club" OST', genre: "new-wave", listened: true },
-  { title: "Soul to Soul", artist: "Stevie Ray Vaughan and Double Trouble", year: 1985 },
+  { title: "Soul to Soul", artist: "Stevie Ray Vaughan and Double Trouble", year: 1985, listened: true, genre: "blues", stars: 1, comment: '"Come On, Pt. III"' },
   { title: "Picture Book", artist: "Simply Red", year: 1985, listened: true, genre: "rock" },
   { title: "Dare to Be Stupid", artist: '"Weird Al" Yankovic', year: 1985 },
   { title: "3", artist: "Indochine", year: 1985, fr: true, comment: '"3e sexe", "Trois nuits par semaine", "Canary Bay", "Tes yeux noirs"' },
@@ -3261,7 +3263,6 @@ const data_1990s: MusicalPiece[] = [
   { title: "Ki-Oku", artist: "Toshinori Kondo, DJ Krush", year: 1996, genre: "trip-hop" },
   { title: "In Sides", artist: "Orbital", year: 1996, genre: "electro" },
   { title: "Don Solaris", artist: "808 State", year: 1996, genre: "electro", listened: true },
-  { title: "Underworld", artist: "Second Toughest In The Infants", year: 1996, genre: "electro" },
   { title: "Spinal Scratch", artist: "Thomas Bangalter", year: 1996, genre: "electro", ep: true, fr: true },
   { title: "Substances", artist: "DJ Cam", year: 1996, genre: "trip-hop", fr: true, listened: true },
   { title: "Venus (Sunshine People)", artist: "Cheek", year: 1996, genre: "electro", fr: true, single: true, listened: true },
@@ -4049,6 +4050,7 @@ const data_2000s: MusicalPiece[] = [
   { title: "The Golden Age of Grotesque", artist: "Marilyn Manson", year: 2003, genre: "metal", perso: true },
   { title: "Take Me to Your Leader", artist: "King Geedorah (MF Doom)", year: 2003, genre: "rap" },
   { title: "Vaudeville Villain", artist: "Viktor Vaughn (MF Doom)", year: 2003, genre: "rap" },
+  { title: "Morning Sci-Fi", artist: "Hybrid", year: 2003, genre: "electro" },
 
   { title: "Symphony of Enchanted Lands II (The Dark Secret)", artist: "Rhapsody of Fire", year: 2004, listened: true, perso: true, genre: "metal", stars: 1, comment: '"Unholy Warcry"' },
   { title: "Bill's Break", artist: "Krazy Baldhead", year: 2004, ep: true, fr: true, genre: "electro" },
@@ -4337,6 +4339,7 @@ const data_2000s: MusicalPiece[] = [
   { title: "3615 TTC", artist: "TTC", year: 2006, genre: "rap", fr: true },
   { title: "Ouest Side", artist: "Booba", year: 2006, genre: "rap", fr: true },
   { title: "Qui suis-je ?", artist: "Sefyu", year: 2006, genre: "rap", fr: true },
+  { title: "I Choose Noise", artist: "Hybrid", year: 2006, genre: "electro" },
 
   { title: "Favourite Worst Nightmare", artist: "Arctic Monkeys", year: 2007, listened: true, genre: "rock", fav: true, stars: 3, comment: '"Brianstorm", "Teddy Picker", "Fluorescent Adolescent"' },
   { title: "Era Vulgaris", artist: "Queens of the Stone Age", year: 2007, listened: true, genre: "hard-rock", stars: 1, fav: true, perso: true },
@@ -4671,6 +4674,7 @@ const data_2010s: MusicalPiece[] = [
   { title: "Broken Bells", artist: "Broken Bells", year: 2010, listened: true, genre: "pop", stars: 1 },
   { title: "Dark Night of the Soul", artist: "Danger Mouse, Sparklehorse", year: 2010 },
   { title: "Scarface d'Afrique", artist: "Alpha 5.20", year: 2010, genre: "rap", fr: true },
+  { title: "Disappear Here", artist: "Hybrid", year: 2010, genre: "electro" },
 
   { title: "Mit Peck", artist: "Vulfpeck", year: 2011, listened: true, genre: "funk", stars: 1, fav: true, ep: true },
   { title: "Pop Culture", artist: "Madeon [YT]", year: 2011, listened: true, genre: "electro", stars: 1, single: true, fav: true, fr: true },
@@ -5383,6 +5387,7 @@ const data_2010s: MusicalPiece[] = [
   { title: "Night Drive (Instrumental Edition)", artist: "Timecop1983", year: 2018, genre: "electro" },
   { title: "Infinity", artist: "Wolfclub", year: 2018, genre: "electro" },
   { title: "Dark All Day", artist: "Gunship", year: 2018, genre: "electro" },
+  { title: "Light of the Fearless", artist: "Hybrid", year: 2018, genre: "electro" },
 
   { title: "The Fearless Flyers II", artist: "The Fearless Flyers", year: 2019, listened: true, genre: "funk", ep: true, stars: 1 },
   { title: "Chronologic", artist: "Caravan Palace", year: 2019, fr: true, listened: true, genre: "pop", meh: true },
@@ -5625,6 +5630,7 @@ const data_2020s: MusicalPiece[] = [
   { title: "DJ-KiCKS: Jessy Lanza", artist: "Various Artists", year: 2021 },
   { title: "Iphigenia", artist: "Wayne Shorter, Esperanza Spalding", year: 2021 },
   { title: "Dune OST", artist: "Hans Zimmer", year: 2021 },
+  { title: "Black Halo", artist: "Hybrid", year: 2021, genre: "electro" },
 
   { title: "The Fearless Flyers III", artist: "The Fearless Flyers", year: 2022, listened: true, stars: 1, genre: "funk", fav: true, ep: true },
   { title: "Return", artist: "Lydian Collective", year: 2022, listened: true, genre: "jazz", stars: 1, fav: true },
@@ -5702,6 +5708,7 @@ const data_2020s: MusicalPiece[] = [
   { title: "Cheat Codes", artist: "Danger Mouse, Black Thought", year: 2022 },
   { title: "Alvvays", artist: "Blue Rev", year: 2022 },
   { title: "Selection 6", artist: "Mitch Murder", year: 2022, genre: "electro", listened: true, stars: 1 },
+  { title: "The Lotus and the Swamp", artist: "Nine Sparks Riots", year: 2022, genre: "funk", listened: true },
 
   { title: "Cracker Island", artist: "Gorillaz", year: 2023, listened: true, genre: "pop", stars: 1, fav: true },
   { title: "Mythologies", artist: "Thomas Bangalter", year: 2023, genre: "classical", listened: true, fr: true },
@@ -5878,7 +5885,7 @@ const data_2020s: MusicalPiece[] = [
   { title: "Artifact", artist: "Parov Stelar", year: 2025, listened: true, genre: "electro", meh: true },
   { title: "Lumen", artist: "Bill Laurance", year: 2025, listened: true, genre: "piano" },
   { title: "Wokel Haus", artist: "Atom TM", year: 2025 },
-  { title: "Live in Italy", artist: "The Fearless Flyers", year: 2025, genre: "funk", live: true },
+  { title: "Live in Italy", artist: "The Fearless Flyers", year: 2025, genre: "funk", live: true, listened: true, stars: 3, fav: true },
   { title: "ANALOG THEORY", artist: "Skinny Hightower, Tyler Gauldin", year: 2025, listened: true, genre: "funk" },
   { title: "Victory", artist: "Madeon", year: 2025, fr: true },
   { title: "Loud Ambient", artist: "The Black Dog", year: 2025, genre: "electro" },
