@@ -4367,7 +4367,6 @@ const data_2000s: MusicalPiece[] = [
   { title: "3615 TTC", artist: "TTC", year: 2006, genre: "rap", fr: true },
   { title: "Ouest Side", artist: "Booba", year: 2006, genre: "rap", fr: true },
   { title: "Qui suis-je ?", artist: "Sefyu", year: 2006, genre: "rap", fr: true },
-  { title: "I Choose Noise", artist: "Hybrid", year: 2006, genre: "electro" },
 
   { title: "Favourite Worst Nightmare", artist: "Arctic Monkeys", year: 2007, listened: true, genre: "rock", fav: true, stars: 3, comment: '"Brianstorm", "Teddy Picker", "Fluorescent Adolescent"' },
   { title: "Era Vulgaris", artist: "Queens of the Stone Age", year: 2007, listened: true, genre: "hard-rock", stars: 1, fav: true, perso: true },
@@ -4702,7 +4701,6 @@ const data_2010s: MusicalPiece[] = [
   { title: "Broken Bells", artist: "Broken Bells", year: 2010, listened: true, genre: "pop", stars: 1 },
   { title: "Dark Night of the Soul", artist: "Danger Mouse, Sparklehorse", year: 2010 },
   { title: "Scarface d'Afrique", artist: "Alpha 5.20", year: 2010, genre: "rap", fr: true },
-  { title: "Disappear Here", artist: "Hybrid", year: 2010, genre: "electro" },
 
   { title: "Mit Peck", artist: "Vulfpeck", year: 2011, listened: true, genre: "funk", stars: 1, fav: true, ep: true },
   { title: "Pop Culture", artist: "Madeon [YT]", year: 2011, listened: true, genre: "electro", stars: 1, single: true, fav: true, fr: true },
