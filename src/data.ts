@@ -418,6 +418,7 @@ const data_1950s: MusicalPiece[] = [
   { title: "Ascenseur pour l'échafaud OST", artist: "Miles Davis", year: 1957 },
   { title: "Bag's Groove", artist: "Miles Davis", year: 1957, listened: true, genre: "jazz", comment: 'RVG remaster' },
   { title: "Here's Little Richard", artist: "Little Richard", year: 1957, listened: true, genre: "rock-n-roll", stars: 1, comment: '"Tutti-Frutti"' },
+  { title: "The Jazz Harpist", artist: "Dorothy Ashby", year: 1957, genre: "jazz" },
 
   { title: "Piccolo Saxo et le Cirque Jolibois", artist: "André Popp, Jean Broussolle, François Périer", year: 1958, genre: "classical", fr: true, listened: true },
   { title: "Lady in Satin", artist: "Billie Holiday", year: 1958, listened: true, genre: "jazz" },
@@ -758,6 +759,7 @@ const data_1960s: MusicalPiece[] = [
   { title: "Follow Me...", artist: "Crispian St. Peters", year: 1966, genre: "folk", comment: '"The Pied Piper" (of Hamelin)' },
   { title: "Them Again", artist: "Them", year: 1966, comment: `with Van Morrison, "It's All Over Now, Baby Blue"` },
   { title: "The Feel of Neil Diamond", artist: "Neil Diamond", year: 1966, comment: `"Solitary Man"` },
+  { title: "Time Won't Let Me", artist: "The Outsiders", year: 1966, single: true },
 
   { title: "I Never Loved a Man the Way I Love You", artist: "Aretha Franklin", year: 1967, listened: true, genre: "soul", stars: 1, fav: true },
   { title: "Wave", artist: "Antônio Carlos Jobim", year: 1967, genre: "jazz", listened: true, comment: 'bossa nova' },
@@ -833,6 +835,9 @@ const data_1960s: MusicalPiece[] = [
   { title: "The Jungle Book OST", artist: "George Bruns, Terry Gilkyson, the Sherman Brothers", year: 1967, genre: "jazz", listened: true },
   { title: "Alligator Bogaloo", artist: "Lou Donaldson", year: 1967, genre: "jazz" },
   { title: "A Hard Road", artist: "John Mayall & the Bluesbreakers", year: 1967, genre: "blues", comment: 'Aynsley Dunbar on drums' },
+  { title: "Soul Finger", artist: "The Bar-Kays", year: 1967, genre: "funk" },
+  { title: "The Electric Prunes", artist: "The Electric Prunes", year: 1967 },
+  { title: "We Are Paintermen", artist: "The Creation", year: 1967, genre: "rock", comment: '"Making Time"' },
 
   { title: "Lady Soul", artist: "Aretha Franklin", year: 1968, listened: true, stars: 1, genre: "soul", comment: '"Chain of Fools", "Groovin", "(You Make Me Feel Like) A Natural Woman"' },
   { title: "New York Is Now!", artist: "Ornette Coleman", year: 1968, genre: "jazz" },
@@ -918,6 +923,8 @@ const data_1960s: MusicalPiece[] = [
   { title: "The Blue Yusef Lateef", artist: "Yusef Lateef", year: 1968 },
   { title: "The Progressive Blues Experiment", artist: "Johnny Winter", year: 1968, genre: "blues" },
   { title: "Blues Helping", artist: "Love Sculpture", year: 1968 },
+  { title: "The Index", artist: "The Index", year: 1968 },
+  { title: "Song of Innocence", artist: "David Axelrod", year: 1968 },
 
   { title: "In the Court of the Crimson King", artist: "King Crimson", year: 1969, genre: "rock", comment: '"21st Century Schizoid Man"' },
   { title: "A Jackson in Your House", artist: "Art Ensemble of Chicago", year: 1969, genre: "jazz", listened: true, meh: true },
@@ -1572,6 +1579,7 @@ const data_1970s: MusicalPiece[] = [
   { title: "Barry Lyndon OST", artist: "Leonard Rosenman (arrangement), Various Artists", year: 1975 },
   { title: "Jaws OST", artist: "John Williams", year: 1975 },
   { title: "Free Hand", artist: "Gentle Giant", year: 1975 },
+  { title: "Inventions for Electric Guitar", artist: "Ash Ra Tempel, Manuel Göttsching", year: 1975, comment: 'Krautrock' },
 
   { title: "The Royal Scam", artist: "Steely Dan", year: 1976, listened: true, fav: true, perso: true, stars: 3, genre: "rock", comment: '"Kid Charlemagne" guitar solo' },
   { title: "Those Southern Knights", artist: "The Crusaders", year: 1976, listened: true, fav: true, stars: 3, genre: "funk", comment: '"Spiral", "Keep That Same Old Feeling"' },
@@ -1667,6 +1675,7 @@ const data_1970s: MusicalPiece[] = [
   { title: "3:47 EST", artist: "Klaatu", year: 1976, listened: true, genre: "rock", stars: 1, fav: true },
   { title: "Year of the Cat", artist: "Al Stewart", year: 1976 },
   { title: "Interview", artist: "Gentle Giant", year: 1976 },
+  { title: "Delicate and Jumpy", artist: "Fania All-Stars", year: 1976 },
 
   { title: "Aja", artist: "Steely Dan", year: 1977, listened: true, fav: true, stars: 4, genre: "rock", comment: 'engineered by Roger Nichols, Bill Schnee, Elliott Scheiner, Al Schmitt. Mastered by Bernie Grundman' },
   { title: "Elegant Gypsy", artist: "Al Di Meola", year: 1977, genre: "fusion", listened: true, stars: 3, fav: true },
@@ -1764,6 +1773,7 @@ const data_1970s: MusicalPiece[] = [
   { title: "Star Wars OST", artist: "John Williams", year: 1977 },
   { title: "The Missing Piece", artist: "Gentle Giant", year: 1977 },
   { title: "Playing the Fool - the Official Live", artist: "Gentle Giant", year: 1977, live: true },
+  { title: "Uptown Top Ranking", artist: "Althea & Donna", year: 1977, single: true, genre: "reggae" },
 
   { title: "Insights", artist: "Toshiko Akiyoshi - Lew Tabackin Big Band", year: 1978, genre: "jazz" },
   { title: "Feels Good to Me", artist: "Bruford", year: 1978, genre: "fusion" },
@@ -1859,6 +1869,8 @@ const data_1970s: MusicalPiece[] = [
   { title: "I Love My Music", artist: "Wild Cherry", year: 1978 },
   { title: "Sir Army Suit", artist: "Klaatu", year: 1978, listened: true, genre: "rock" },
   { title: "Giant For a Day!", artist: "Gentle Giant", year: 1978 },
+  { title: "No New York", artist: "Contortions, Teenage Jesus and the Jerks, Mars, D.N.A.", year: 1978, comment: 'no wave, produced by Brian Eno' },
+  { title: "Warm Leatherette", artist: "The Normal", year: 1978, single: true },
 
   { title: "London Calling", artist: "The Clash", year: 1979, perso: true, listened: true, genre: "rock", comment: `Offert en cadeau (2-CD box set), "Brand New Cadillac", "Hateful", "Rudy Can't Fail", "Clampdown", "The Guns of Brixton", "I'm Not Down", "Train in Vain (Stand By Me)"`, stars: 4, fav: true },
   { title: "One on One", artist: "Bob James and Earl Klugh", year: 1979, genre: "jazz" },
@@ -1949,6 +1961,8 @@ const data_1970s: MusicalPiece[] = [
   { title: "Only the Wild Survive", artist: "Wild Cherry", year: 1979 },
   { title: "20 Jazz Funk Greats", artist: "Throbbing Gristle", year: 1979, comment: 'Beachy Head album cover' },
   { title: "No Stranger To Love", artist: "Roy Ayers", year: 1979 },
+  { title: "This Heat", artist: "This Heat", year: 1979 },
+  { title: "(GI)", artist: "The Germs", year: 1979, genre: "punk" },
 ];
 
 const data_1980s: MusicalPiece[] = [
@@ -2206,6 +2220,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "I Love My Lady", artist: "Johnny Mathis", year: 1982, listened: true, genre: "soul" },
   { title: "Invitation", artist: "Jaco Pastorius", year: 1982, genre: "fusion", live: true, listened: true },
   { title: "E.T. The Extra-Terrestrial OST", artist: "John Williams", year: 1982 },
+  { title: "Don't Make Me Wait", artist: "The Peech Boys", year: 1982, single: true, genre: "electro", comment: 'produced by Paradise Garage DJ Larry Levan' },
 
   { title: "She's So Unusual", artist: "Cyndi Lauper", year: 1983, comment: '"Time After Time", "Girls Just Want to Have Fun"', listened: true, genre: "pop" },
   { title: "Metal Health", artist: "Quiet Riot", year: 1983 },
@@ -2285,6 +2300,9 @@ const data_1980s: MusicalPiece[] = [
   { title: "The Ballad of the Fallen", artist: "Charlie Haden", year: 1983, genre: "jazz", listened: true },
   { title: "Balls to the Wall", artist: "Accept", year: 1983, genre: "metal" },
   { title: "The Big Chill OST", artist: "Various Artists", year: 1983 },
+  { title: "Enter", artist: "Cybotron", year: 1983, genre: "electro", comment: 'w/ Juan Atkins, Detroit techno' },
+  { title: "Beat Bop", artist: "Rammellzee, K-Rob", year: 1983, single: true, genre: "rap" },
+  { title: "Blood Red River", artist: "The Scientists", year: 1983 },
 
   { title: "Purple Rain", artist: "Prince and the Revolution", year: 1984, perso: true },
   { title: "Agent Provocateur", artist: "Foreigner", year: 1984, listened: true, genre: "rock", comment: '"I Wanna Know What Love Is"' },
@@ -2358,6 +2376,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "Against All Odds OST", artist: "Various Artists", year: 1984, comment: '"Against All Odds (Take a Look at Me Now)" by Phil Collins' },
   { title: "Scatology", artist: "Coil", year: 1984 },
   { title: "Body and Soul", artist: "Joe Jackson", year: 1984 },
+  { title: "From the Hip", artist: "Section 25", year: 1984 },
 
   { title: "Freaky Styley", artist: "Red Hot Chili Peppers", year: 1985, listened: true, genre: "funk", stars: 1, fav: true },
   { title: "Hounds of Love", artist: "Kate Bush", year: 1985, comment: '"Running Up That Hill"' },
@@ -2426,6 +2445,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "Études pour piano, Livre 1", artist: "Ligeti", year: 1985, genre: "piano" },
   { title: "Slave to the Rhythm", artist: "Grace Jones", year: 1985 },
   { title: "Spears", artist: "Tribal Tech", year: 1985, genre: "fusion" },
+  { title: "The Album", artist: "Mantronix", year: 1985, genre: "rap" },
 
   { title: "Master Of Puppets", artist: "Metallica", year: 1986, listened: true, fav: true, stars: 2, genre: "metal", comment: '"Battery", "Welcome Home (Sanitarium)"' },
   { title: "Song X", artist: "Pat Metheny and Ornette Coleman", year: 1986, genre: "jazz" },
@@ -2632,6 +2652,8 @@ const data_1980s: MusicalPiece[] = [
   { title: "Blue Bell Knoll", artist: "Cocteau Twins", year: 1988 },
   { title: "Rain Man OST", artist: "Hans Zimmer", year: 1988 },
   { title: "Spirit of Eden", artist: "Talk Talk", year: 1988 },
+  { title: "Just Want Another Chance", artist: "Reese (Kevin Saunderson)", year: 1988, single: true, genre: "electro" },
+  { title: "To the Batmobile Let's Go", artist: "The Todd Terry Project", year: 1988, genre: "electro" },
 
   { title: "Bleu Blanc Vert", artist: "Jean-Louis Aubert", year: 1989, fr: true, perso: true, comment: `"Voilà c'est fini", "Univers", "Le Bout du rouleau"`, listened: true, genre: "rock", stars: 1, fav: true },
   { title: "Bleach", artist: "Nirvana", year: 1989, genre: "grunge", listened: true, comment: '"About a Girl"' },
@@ -2847,6 +2869,7 @@ const data_1990s: MusicalPiece[] = [
   { title: "Spine of God", artist: "Monster Magnet", year: 1991, genre: "rock" },
   { title: "Wretch", artist: "Kyuss", year: 1991, genre: "rock" },
   { title: "Soul, Glitter & Sin", artist: "Thee Hypnotics", year: 1991, genre: "rock" },
+  { title: "13-Point Program to Destroy America", artist: "Nation of Ulysses", year: 1991, genre: "punk" },
 
   { title: "Tostaky", artist: "Noir Désir", year: 1992, fr: true, genre: "rock", comment: '"Here It Comes Slowly", "Ici Paris", "Oublié" (end drum sample), "One Trip One Noise", "Tostaky (Le continent)", "Marlène", "Lolita nie en bloc"', listened: true, stars: 4, fav: true, perso: true },
   { title: "Reel to Reel", artist: "Grand Puba", year: 1992, listened: true, genre: "rap" },
@@ -3030,6 +3053,8 @@ const data_1990s: MusicalPiece[] = [
   { title: "Chronologie", artist: "Jean-Michel Jarre", year: 1993, fr: true },
   { title: "The Wheel", artist: "Rosanne Cash", year: 1993, genre: "country" },
   { title: "DOOM OST", artist: "Bobby Prince", year: 1993, genre: "vgm" },
+  { title: "Cats and Dogs", artist: "Royal Trux", year: 1993 },
+  { title: "Phylyps Trax", artist: "Basic Channel", year: 1993, single: true, genre: "electro" },
 
   { title: "The Return of the Space Cowboy", artist: "Jamiroquai", year: 1994, listened: true, genre: "funk", stars: 3, fav: true, perso: true, comment: '"Manifest Destiny", "Mr Moon", "Scam"' },
   { title: "The Suitcase - Live in Köln '94", artist: "Steve Kahn", year: 1994, genre: "fusion", live: true },
