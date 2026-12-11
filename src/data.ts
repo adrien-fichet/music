@@ -476,6 +476,8 @@ const data_1950s: MusicalPiece[] = [
   { title: "At the Gate of the Horn", artist: "Memphis Slim", year: 1959, comment: `"Steppin' Out"`, listened: true, genre: "blues", stars: 1, fav: true },
   { title: "Little Girl Blue", artist: "Nina Simone", year: 1959, comment: '"I loves you, Porgy", "My Baby Just Cares For Me"', listened: true, genre: "jazz", stars: 1 },
   { title: "Berry Is On Top", artist: "Chuck Berry", year: 1959, comment: '"Carol"', genre: "rock-n-roll", listened: true },
+  { title: "Down and Out Blues", artist: "Sonny Boy Williamson", year: 1959, genre: "blues" },
+  { title: "Willie's Blues", artist: "Willie Dixon, Memphis Slim", year: 1959, genre: "blues" },
 ];
 
 const data_1960s: MusicalPiece[] = [
@@ -696,6 +698,7 @@ const data_1960s: MusicalPiece[] = [
   { title: "Rubber Soul", artist: "The Beatles", year: 1965, listened: true, fav: true, perso: true, stars: 3, genre: "rock", comment: '"Norvegian Wood (This Bird Has Flown)", "Michelle", "In My Life"' },
   { title: "Help!", artist: "The Beatles", year: 1965, comment: `"Ticket To Ride", "Yesterday", "I've Just Seen a Face"`, listened: true, stars: 3, fav: true, genre: "rock" },
   { title: "Maiden Voyage", artist: "Herbie Hancock", year: 1965, genre: "jazz", listened: true, comment: '"Dolphin Dance", Ron Carter/Tony Williams on bass/drums, recorded by Rudy Van Gelder', stars: 2, fav: true },
+  { title: "The Pretty Things", artist: "The Pretty Things", year: 1965, genre: "rock" },
 
   { title: "At the Golden Circle, Vol. 1", artist: "Ornette Coleman Trio", year: 1966, genre: "jazz", live: true },
   { title: "Unity", artist: "Larry Young", year: 1966, genre: "jazz" },
@@ -829,6 +832,7 @@ const data_1960s: MusicalPiece[] = [
   { title: "Le Téléphon", artist: "Nino Ferrer", year: 1967, single: true, fr: true, genre: "chanson" },
   { title: "The Jungle Book OST", artist: "George Bruns, Terry Gilkyson, the Sherman Brothers", year: 1967, genre: "jazz", listened: true },
   { title: "Alligator Bogaloo", artist: "Lou Donaldson", year: 1967, genre: "jazz" },
+  { title: "A Hard Road", artist: "John Mayall & the Bluesbreakers", year: 1967, genre: "blues", comment: 'Aynsley Dunbar on drums' },
 
   { title: "Lady Soul", artist: "Aretha Franklin", year: 1968, listened: true, stars: 1, genre: "soul", comment: '"Chain of Fools", "Groovin", "(You Make Me Feel Like) A Natural Woman"' },
   { title: "New York Is Now!", artist: "Ornette Coleman", year: 1968, genre: "jazz" },
@@ -875,7 +879,7 @@ const data_1960s: MusicalPiece[] = [
   { title: "Waiting for the Sun", artist: "The Doors", year: 1968, listened: true, genre: "rock", stars: 3, fav: true, comment: '"Spanish Caravan"' },
   { title: "GRIS-gris", artist: "Dr. John, the Night Tripper", year: 1968, listened: true, genre: "rock", stars: 1 },
   { title: "In-A-Gadda-Da-Vida", artist: "Iron Butterfly", year: 1968, listened: true, genre: "rock", comment: 'Psychedelic rock, 17-minute title track (riff = Sunshine of Your Love?), "Most Anything You Want" = Light My Fire?', stars: 1 },
-  { title: "S.F. Sorrow", artist: "Pretty Things", year: 1968 },
+  { title: "S.F. Sorrow", artist: "The Pretty Things", year: 1968, genre: "rock" },
   { title: "Bookends", artist: "Simon & Garfunkel", year: 1968, comment: '"Mrs. Robinson"' },
   { title: "Ogdens' Nut Gone Flake", artist: "Small Faces", year: 1968 },
   { title: "Eli & the 13th Confession", artist: "Laura Nyro", year: 1968 },
@@ -913,6 +917,7 @@ const data_1960s: MusicalPiece[] = [
   { title: "The Champ", artist: "The Mohawks", year: 1968 },
   { title: "The Blue Yusef Lateef", artist: "Yusef Lateef", year: 1968 },
   { title: "The Progressive Blues Experiment", artist: "Johnny Winter", year: 1968, genre: "blues" },
+  { title: "Blues Helping", artist: "Love Sculpture", year: 1968 },
 
   { title: "In the Court of the Crimson King", artist: "King Crimson", year: 1969, genre: "rock", comment: '"21st Century Schizoid Man"' },
   { title: "A Jackson in Your House", artist: "Art Ensemble of Chicago", year: 1969, genre: "jazz", listened: true, meh: true },
@@ -1008,6 +1013,11 @@ const data_1960s: MusicalPiece[] = [
   { title: "First Take", artist: "Roberta Flack", year: 1969, listened: true, genre: "soul", stars: 2, fav: true },
   { title: "Streetnoise", artist: "Brian Auger and the Trinity", year: 1969, genre: "fusion" },
   { title: "Babylon", artist: "Dr. John", year: 1969 },
+  { title: "Flash", artist: "Moving Sidewalks", year: 1969, genre: "rock", comment: 'pre-ZZ Top' },
+  { title: "On Time", artist: "Grand Funk Railroad", year: 1969, genre: "hard-rock" },
+  { title: "Yer' Album", artist: "James Gang", year: 1969 },
+  { title: "Rare Earth", artist: "Rare Earth", year: 1969 },
+  { title: "Bedlam", artist: "Rustix", year: 1969 },
 ];
 
 const data_1970s: MusicalPiece[] = [
@@ -1100,6 +1110,7 @@ const data_1970s: MusicalPiece[] = [
   { title: "Everything Is Everything", artist: "Donny Hathaway", year: 1970, comment: '"The Ghetto"' },
   { title: "The Aristocats OST", artist: "George Bruns, Terry Gilkyson, the Sherman Brothers", year: 1970, genre: "jazz", listened: true, comment: `"Ev'rybody Wants to Be a Cat"` },
   { title: "Idlewild South", artist: "The Allman Brothers Band", year: 1970, genre: "rock", listened: true, comment: '"In Memory of Elizabeth Reed", "Hoochie Coochie Man"', stars: 2, fav: true },
+  { title: "James Gang Rides Again", artist: "James Gang", year: 1970 },
 
   { title: "Led Zeppelin IV", artist: "Led Zeppelin", year: 1971, perso: true, genre: "hard-rock", listened: true, stars: 4, fav: true, comment: '"Black Dog", "Rock and Roll", "The Battle of Evermore", "Stairway to Heaven", "Going to California", "When the Levee Breaks"' },
   { title: "Energy", artist: "Jeremy Steig", year: 1971, genre: "fusion" },
@@ -1190,6 +1201,8 @@ const data_1970s: MusicalPiece[] = [
   { title: "Sabelithe", artist: "John Chowning", year: 1971, listened: true, genre: "electro", single: true },
   { title: "Un été 42 OST", artist: "Michel Legrand", year: 1971, fr: true },
   { title: "Acquiring the Taste", artist: "Gentle Giant", year: 1971, listened: true, genre: "rock", stars: 1 },
+  { title: "Thirds", artist: "James Gang", year: 1971 },
+  { title: "Growers of Mushroom", artist: "Leaf Hound", year: 1971, genre: "hard-rock" },
 
   { title: "Exile on Main Street", artist: "The Rolling Stones", year: 1972, genre: "rock" },
   { title: "Ethiopian Knights", artist: "Donald Byrd", year: 1972, genre: "fusion" },
@@ -1284,6 +1297,7 @@ const data_1970s: MusicalPiece[] = [
   { title: "Eat a Peach", artist: "The Allman Brothers Band", year: 1972, listened: true, fav: true, stars: 2, genre: "rock", comment: '"Les Brers in A Minor", "One Way Out" (live), 	"Trouble No More" (live)' },
   { title: "Three Friends", artist: "Gentle Giant", year: 1972, listened: true, genre: "rock", stars: 1, comment: 'title track' },
   { title: "Octopus", artist: "Gentle Giant", year: 1972 },
+  { title: "Made In England", artist: "Atomic Rooster", year: 1972, genre: "rock", comment: 'Chris Farlowe on vocals' },
 
   { title: "The Dark Side of the Moon", artist: "Pink Floyd", year: 1973, listened: true, fav: true, stars: 4, genre: "rock", perso: true, comment: '"Breathe (In the Air)", "Time", "The Great Gig in the Sky" (vocals by Clare Torry), "Money", "Us and Them", "Brain Damage"' },
   { title: "Love Devotion Surrender", artist: "Santana & McLaughlin", year: 1973, genre: "fusion" },
@@ -1456,7 +1470,7 @@ const data_1970s: MusicalPiece[] = [
   { title: "Anthology", artist: "Diana Ross and the Supremes", year: 1974 },
   { title: "Eldorado", artist: "Electric Light Orchestra", year: 1974, listened: true, genre: "rock" },
   { title: "Winter In America", artist: "Gil Scott-Heron / Brian Jackson", year: 1974, listened: true, genre: "soul" },
-  { title: "I Want to See the Bright Lights Tonight", artist: "Richard and Linda Thompson", year: 1974 },
+  { title: "I Want to See the Bright Lights Tonight", artist: "Richard and Linda Thompson", year: 1974, listened: true, genre: "rock", stars: 1 },
   { title: "Heart Like a Wheel", artist: "Linda Ronstadt", year: 1974, listened: true, genre: "country", comment: `"You're No Good"` },
   { title: "You", artist: "Gong", year: 1974 },
   { title: "Native Dancer", artist: "Wayne Shorter", year: 1974, genre: "fusion" },
@@ -2000,7 +2014,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "Sound Affects", artist: "The Jam", year: 1980, listened: true, meh: true, genre: "rock" },
   { title: "Los Angeles", artist: "X", year: 1980 },
   { title: "Flash Gordon OST", artist: "Queen", year: 1980, listened: true, genre: "rock" },
-  { title: "Ace of Spades", artist: "Motörhead", year: 1980 },
+  { title: "Ace of Spades", artist: "Motörhead", year: 1980, genre: "hard-rock" },
   { title: "Scary Monsters (and Super Creeps)", artist: "David Bowie", year: 1980, listened: true, genre: "rock", comment: '"Ashes to Ashes", "Fashion"' },
   { title: "Diana", artist: "Diana Ross", year: 1980, listened: true, genre: "disco", comment: `"Upside Down", "I'm Coming Out"`, stars: 1, fav: true },
   { title: "Closer", artist: "Joy Division", year: 1980, listened: true, genre: "new-wave" },
@@ -2024,6 +2038,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "Star Wars V: The Empire Strikes Back OST", artist: "John Williams", year: 1980 },
   { title: "The Turn of a Friendly Card", artist: "The Alan Parsons Project", year: 1980 },
   { title: "Civilian", artist: "Gentle Giant", year: 1980 },
+  { title: "Telekon", artist: "Gary Numan", year: 1980, genre: "new-wave" },
 
   { title: "Fire of Unknown Origin", artist: "Blue Öyster Cult", year: 1981, listened: true, fav: true, stars: 1, genre: "hard-rock", comment: `"Burnin' For You"` },
   { title: "Word of Mouth", artist: "Jaco Pastorius", year: 1981, genre: "fusion" },
@@ -2080,7 +2095,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "Architecture & Morality", artist: "Orchestral Manoeuvres in the Dark", year: 1981 },
   { title: "I Love Rock 'n' Roll", artist: "Joan Jett & the Blackhearts", year: 1981, listened: true, genre: "rock", comment: '"Victim of Circumstance", "Oh Woe Is Me", "Louie Louie"', stars: 1 },
   { title: "Non-Stop Erotic Cabaret", artist: "Soft Cell", year: 1981 },
-  { title: "No Sleep 'Til Hammersmith", artist: "Motörhead", year: 1981 },
+  { title: "No Sleep 'Til Hammersmith", artist: "Motörhead", year: 1981, genre: "hard-rock" },
   { title: "Penthouse and Pavement", artist: "Heaven 17", year: 1981, listened: true, meh: true, genre: "rock" },
   { title: "Juju", artist: "Siouxsie and the Banshees", year: 1981, listened: true, genre: "rock" },
   { title: "Kollaps", artist: "Einstürzende Neubauten", year: 1981 },
@@ -2106,6 +2121,8 @@ const data_1980s: MusicalPiece[] = [
   { title: "Fabienne Thibeault", artist: "Fabienne Thibeault", year: 1981 },
   { title: "Red Mecca", artist: "Cabaret Voltaire", year: 1981 },
   { title: "Raiders of the Lost Ark OST", artist: "John Williams", year: 1981, listened: true, genre: "classical" },
+  { title: "TC Matic", artist: "TC Matic", year: 1981 },
+  { title: "Thirty Thousand Feet Over China", artist: "The Passions", year: 1981, genre: "new-wave" },
 
   { title: "The Nightfly", artist: "Donald Fagen", year: 1982, listened: true, fav: true, stars: 3, genre: "rock" },
   { title: "I.O.U.", artist: "Allan Holdsworth", year: 1982, genre: "fusion" },
@@ -2288,7 +2305,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "Thomas the Tank Engine Theme Song", artist: "Thomas & Friends", year: 1984, genre: "meme", listened: true },
   { title: "Time to Move", artist: "Carmen", year: 1984, listened: true, genre: "disco", single: true },
   { title: "You Spin Me Round (Like a Record)", artist: "Dead or Alive", year: 1984, single: true, listened: true, genre: "new-wave" },
-  { title: "No Remorse", artist: "Motörhead", year: 1984 },
+  { title: "No Remorse", artist: "Motörhead", year: 1984, genre: "hard-rock" },
   { title: "Self Control", artist: "Raf", year: 1984, listened: true, genre: "disco", single: true },
   { title: "Self Control", artist: "Laura Branigan", year: 1984, listened: true, genre: "pop" },
   { title: "West End Girls", artist: "Pet Shop Boys", year: 1984, single: true, listened: true, genre: "pop" },
@@ -2377,7 +2394,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "Don't Stand Me Down", artist: "Dexys Midnight Runners", year: 1985 },
   { title: "That's The Way I Feel Now - A Tribute To Thelonious Monk", artist: "Various Artists", year: 1985, genre: "jazz" },
   { title: "Low-life", artist: "New Order", year: 1985, listened: true, genre: "new-wave", stars: 1 },
-  { title: "Psycho-candy", artist: "The Jesus and Mary Chain", year: 1985, listened: false },
+  { title: "Psycho-candy", artist: "The Jesus and Mary Chain", year: 1985 },
   { title: "Meat is Murder", artist: "The Smiths", year: 1985, listened: true, genre: "rock", comment: '"Barbarism Begins at Home"' },
   { title: "Rum Sodomy & the Lash", artist: "The Pogues", year: 1985, listened: true, genre: "folk", comment: '"A Pistol For Paddy Garcia"', stars: 1, fav: true },
   { title: "Suzanne Vega", artist: "Suzanne Vega", year: 1985, listened: true, genre: "folk" },
@@ -2388,7 +2405,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "No Jacket Required", artist: "Phil Collins", year: 1985, listened: true, genre: "pop", comment: `"Sussudio", "One More Night", "Don't Lose My Number", "Take Me Home"`, stars: 1 },
   { title: "Rhythm of the Night", artist: "DeBarge", year: 1985, listened: true, genre: "pop" },
   { title: "We Care a Lot", artist: "Faith No More", year: 1985 },
-  { title: "Flash", artist: "Jeff Beck", year: 1985, listened: false, genre: "pop" },
+  { title: "Flash", artist: "Jeff Beck", year: 1985 },
   { title: "The Dream of the Blue Turtles", artist: "Sting", year: 1985, comment: '"Fortress Around Your Heart"', listened: true, stars: 1, fav: true, genre: "rock" },
   { title: "Rain Dogs", artist: "Tom Waits", year: 1985, listened: true, genre: "rock" },
   { title: "The Indestructible Beat of Soweto", artist: "Various Artists", year: 1985 },
@@ -2477,6 +2494,7 @@ const data_1980s: MusicalPiece[] = [
   { title: "Paryż - Moskwa 17:15 / Odmiana przez osoby", artist: "Obywatel G.C.", year: 1986, single: true, listened: true, genre: "rock" },
   { title: "Jazz from Hell", artist: "Frank Zappa", year: 1986 },
   { title: "Washing Machine", artist: "Mr. Fingers", year: 1986, comment: '"Can You Feel It"' },
+  { title: "Power and Pain", artist: "Whiplash", year: 1986, genre: "metal" },
 
   { title: "Paid in Full", artist: "Eric B. & Rakim", year: 1987, genre: "rap" },
   { title: "Marsalis Standard Time, Vol. I", artist: "Wynton Marsalis", year: 1987, genre: "jazz" },
@@ -2680,6 +2698,8 @@ const data_1980s: MusicalPiece[] = [
   { title: "Paradise (Big Fun)", artist: "Inner City", year: 1989, comment: '"Good Life"' },
   { title: "Le Grand Bleu OST", artist: "Eric Serra", year: 1989, fr: true, listened: true, genre: "pop" },
   { title: "The Seeds of Love", artist: "Tears for Fears", year: 1989 },
+  { title: "Mental Floss for the Globe", artist: "Urban Dance Squad", year: 1989 },
+  { title: "Raging Slab", artist: "Raging Slab", year: 1989, genre: "hard-rock" },
 ];
 
 const data_1990s: MusicalPiece[] = [
@@ -2823,6 +2843,10 @@ const data_1990s: MusicalPiece[] = [
   { title: "A Little Ain't Enough", artist: "David Lee Roth", year: 1991 },
   { title: "Frequencies", artist: "LFO", year: 1991, genre: "electro" },
   { title: "Road To Freedom", artist: "Young Disciples", year: 1991 },
+  { title: "Vegas Throat", artist: "Barkmarket", year: 1991, genre: "rock" },
+  { title: "Spine of God", artist: "Monster Magnet", year: 1991, genre: "rock" },
+  { title: "Wretch", artist: "Kyuss", year: 1991, genre: "rock" },
+  { title: "Soul, Glitter & Sin", artist: "Thee Hypnotics", year: 1991, genre: "rock" },
 
   { title: "Tostaky", artist: "Noir Désir", year: 1992, fr: true, genre: "rock", comment: '"Here It Comes Slowly", "Ici Paris", "Oublié" (end drum sample), "One Trip One Noise", "Tostaky (Le continent)", "Marlène", "Lolita nie en bloc"', listened: true, stars: 4, fav: true, perso: true },
   { title: "Reel to Reel", artist: "Grand Puba", year: 1992, listened: true, genre: "rap" },
@@ -2901,6 +2925,8 @@ const data_1990s: MusicalPiece[] = [
   { title: "Singles OST", artist: "Various Artists", year: 1992 },
   { title: "Pieces of Africa", artist: "Kronos Quartet", year: 1992 },
   { title: "Amused to Death", artist: "Roger Waters", year: 1992 },
+  { title: "King King", artist: "The Red Devils", year: 1992, genre: "blues", comment: 'produced by Rick Rubin' },
+  { title: "Paul Weller", artist: "Paul Weller", year: 1992, genre: "rock" },
 
   { title: "Emergency on Planet Earth", artist: "Jamiroquai", year: 1993, listened: true, genre: "funk", stars: 3, fav: true, perso: true, comment: '"Blow Your Mind", "Revolution 1993", Cabal Online bg music' },
   { title: "Blue Light 'til Dawn", artist: "Cassandra Wilson", year: 1993, genre: "jazz" },
@@ -2954,7 +2980,7 @@ const data_1990s: MusicalPiece[] = [
   { title: "A Mí Me Gusta", artist: "Los del Río", year: 1993, comment: '"Macarena"' },
   { title: "The Guide (Wommat)", artist: "Youssou N'Dour", year: 1993 },
   { title: "New Wave", artist: "The Auteurs", year: 1993 },
-  { title: "Fuzzy", artist: "Grant Lee Buffalo", year: 1993, listened: false, genre: "rock" },
+  { title: "Fuzzy", artist: "Grant Lee Buffalo", year: 1993, genre: "rock" },
   { title: "Rouge", artist: "Jean-Jacques Goldman", year: 1993, fr: true },
   { title: "Alapalooza", artist: '"Weird Al" Yankovic', year: 1993, listened: true, genre: "rock", comment: '"Bedrock Anthem" (RHCP), "Bohemian Polka"' },
   { title: "Whatever", artist: "Aimee Mann", year: 1993, listened: true, genre: "rock", stars: 1 },
@@ -3057,7 +3083,7 @@ const data_1990s: MusicalPiece[] = [
   { title: "Protection", artist: "Massive Attack", year: 1994, listened: true, genre: "trip-hop", stars: 1 },
   { title: "Talking Timbuktu", artist: "Ali Farka Touré with Ry Cooder", year: 1994 },
   { title: "G. Love and Special Sauce", artist: "G. Love and Special Sauce", year: 1994, listened: true, genre: "rap", comment: "Jazz/funk/blues/rap" },
-  { title: "Yank Crime", artist: "Drive Like Jehu", year: 1994, listened: false },
+  { title: "Yank Crime", artist: "Drive Like Jehu", year: 1994 },
   { title: "Vauxhall and I", artist: "Morrissey", year: 1994, listened: true, genre: "rock" },
   { title: "Dies irae", artist: "Noir Désir", year: 1994, fr: true, listened: true, genre: "rock", live: true, stars: 1, perso: true },
   { title: "Brutal Youth", artist: "Elvis Costello", year: 1994, listened: true, genre: "rock", meh: true },
@@ -3113,7 +3139,7 @@ const data_1990s: MusicalPiece[] = [
   { title: "Daydream", artist: "Mariah Carey", year: 1995 },
   { title: "Toy Story OST", artist: "Randy Newman", year: 1995 },
   { title: "This is How We Do It", artist: "Montell Jordan", year: 1995 },
-  { title: "Boulevard", artist: "St Germain", year: 1995, listened: false, genre: "electro", fr: true },
+  { title: "Boulevard", artist: "St Germain", year: 1995, genre: "electro", fr: true },
   { title: "Shin Kidousenki Gundam Wing: Operation 1 OST", artist: "Kow Otani, Two-Mix, Rumi Ooishi", year: 1995, perso: true, listened: true, stars: 3, fav: true, genre: "rock", comment: "Most nostalgia hard-hitting album?" },
   { title: "Gangsta's Paradise", artist: "Coolio", year: 1995 },
   { title: "One Hot Minute", artist: "Red Hot Chili Peppers", year: 1995, listened: true, genre: "funk" },
@@ -3195,7 +3221,7 @@ const data_1990s: MusicalPiece[] = [
   { title: "Detective Conan Main Theme", artist: "Katsuo Ōno", year: 1996, genre: "funk", single: true, listened: true, stars: 1 },
   { title: "Endtroducing...", artist: "DJ Shadow", year: 1996, listened: true, genre: "trip-hop", stars: 1, fav: true, comment: '"Building Steam with a Grain of Salt", "Changeling", "Midnight in a Perfect World"' },
   { title: "Spice", artist: "Spice Girls", year: 1996, listened: true, genre: "pop", comment: '"Wannabe"', meh: true },
-  { title: "Sahra", artist: "Khaled", year: 1996, listened: false, genre: "world", comment: 'Raï, "Aïcha" (composed by JJG)' },
+  { title: "Sahra", artist: "Khaled", year: 1996, genre: "world", comment: 'Raï, "Aïcha" (composed by JJG)' },
   { title: "Soirée Disco", artist: "Boris", year: 1996, fr: true, genre: "disco", perso: true, listened: true },
   { title: "Louisiana Hot Sauce", artist: "The Jazz Crusaders", year: 1996 },
   { title: "Fountains of Wayne", artist: "Fountains of Wayne", year: 1996 },
@@ -3310,7 +3336,7 @@ const data_1990s: MusicalPiece[] = [
   { title: "No One But You (Only the Good Die Young)", artist: "Queen", year: 1997, single: true, listened: true, genre: "rock" },
   { title: "Aquarium", artist: "Aqua", year: 1997, comment: '"Barbie Girl"', listened: true, genre: "pop" },
   { title: "Partir un jour", artist: "2Be3", year: 1997, fr: true, listened: true, genre: "pop", meh: true, comment: 'Rick roll cover...' },
-  { title: "30", artist: "Laurent Garnier", year: 1997, listened: false, genre: "electro", fr: true },
+  { title: "30", artist: "Laurent Garnier", year: 1997, genre: "electro", fr: true },
   { title: "Vento De Maio", artist: "Elis Regina", year: 1997 },
   { title: "Blur", artist: "Blur", year: 1997, listened: true, genre: "rock", comment: '"Beetlebum", "Song 2", "On Your Own"', stars: 1 },
   { title: "Brown Album", artist: "Primus", year: 1997 },
@@ -3432,7 +3458,7 @@ const data_1990s: MusicalPiece[] = [
   { title: "Flying Dog", artist: "Paul Gilbert", year: 1998, listened: true, genre: "pop", comment: 'Power pop, "Down to Mexico"' },
   { title: "Big Calm", artist: "Morcheeba", year: 1998, listened: true, genre: "trip-hop", stars: 2, fav: true, perso: true },
   { title: "Fantaisie Militaire", artist: "Alain Bashung", year: 1998, listened: true, fr: true, genre: "rock", comment: '"La nuit je mens", "Mes prisons"', stars: 1, fav: true },
-  { title: "Super Discount", artist: "Etienne de Crécy", year: 1998, fr: true, listened: false, genre: "electro" },
+  { title: "Super Discount", artist: "Etienne de Crécy", year: 1998, fr: true, genre: "electro" },
   { title: "Music Sounds Better With You", artist: "Stardust", year: 1998, fr: true, listened: true, genre: "electro", single: true, comment: 'sample from "Fate" (Chaka Khan), Thomas Bangalter', stars: 1, fav: true },
   { title: "If You Need Me / Rock 'N Soul", artist: "Solomon Burke", year: 1998 },
   { title: "Mamagubida", artist: "Tryo", year: 1998, fr: true, genre: "reggae", perso: true, live: true, listened: true, comment: '"Regardez-les", "Bêtisier"', stars: 1 },
@@ -4051,6 +4077,7 @@ const data_2000s: MusicalPiece[] = [
   { title: "Take Me to Your Leader", artist: "King Geedorah (MF Doom)", year: 2003, genre: "rap" },
   { title: "Vaudeville Villain", artist: "Viktor Vaughn (MF Doom)", year: 2003, genre: "rap" },
   { title: "Morning Sci-Fi", artist: "Hybrid", year: 2003, genre: "electro" },
+  { title: "Hotel Vast Horizon", artist: "Chris Whitley", year: 2003, genre: "rock" },
 
   { title: "Symphony of Enchanted Lands II (The Dark Secret)", artist: "Rhapsody of Fire", year: 2004, listened: true, perso: true, genre: "metal", stars: 1, comment: '"Unholy Warcry"' },
   { title: "Bill's Break", artist: "Krazy Baldhead", year: 2004, ep: true, fr: true, genre: "electro" },
@@ -4106,7 +4133,7 @@ const data_2000s: MusicalPiece[] = [
   { title: "Abattoir Blues / The Lyre of Orpheus", artist: "Nick Cave & the Bad Seeds", year: 2004, listened: true, genre: "rock" },
   { title: "Rejoicing In the Hands of the Golden Empress", artist: "Devendra Banhart", year: 2004, listened: true, genre: "folk", meh: true },
   { title: "Penance Soirée", artist: "The Icarus Line", year: 2004 },
-  { title: "Scissor Sisters", artist: "Scissor Sisters", year: 2004 },
+  { title: "Scissor Sisters", artist: "Scissor Sisters", year: 2004, listened: true, genre: "pop" },
   { title: "Destroy Rock & Roll", artist: "Mylo", year: 2004, listened: true, genre: "electro", comment: '"Drop the Pressure"' },
   { title: "Medùlla", artist: "Björk", year: 2004, listened: true, genre: "pop", meh: true },
   { title: "Four to the Floor (Thin White Duke mix)", artist: "Starsailor", year: 2004, listened: true, genre: "electro", single: true, stars: 1, fav: true },
@@ -4148,6 +4175,7 @@ const data_2000s: MusicalPiece[] = [
   { title: "Debout les yeux ouverts", artist: "Sinsémilia", year: 2004, fr: true },
   { title: "The Slickness", artist: "Prince Po", year: 2004 },
   { title: "La fierté des nôtres", artist: "Rhoff", year: 2004, fr: true, genre: "rap", listened: true },
+  { title: "War Crime Blues", artist: "Chris Whitley", year: 2004 },
 
   { title: "Dynamite", artist: "Jamiroquai", year: 2005, listened: true, fav: true, stars: 2, genre: "funk" },
   { title: "Mezmerize", artist: "System Of A Down", year: 2005, perso: true, listened: true, genre: "metal", fav: true, stars: 2 },
@@ -4961,6 +4989,7 @@ const data_2010s: MusicalPiece[] = [
   { title: "The Albatross", artist: "Foxing", year: 2013 },
   { title: "Evil Friends", artist: "Portugal. The Man", year: 2013 },
   { title: "Or noir", artist: "Kaaris", year: 2013, fr: true, genre: "rap" },
+  { title: "Tonight", artist: "Millionaires", year: 2013 },
 
   { title: "Fugue State", artist: "Vulfpeck", year: 2014, ep: true, listened: true, genre: "funk", stars: 3, fav: true, comment: '"1612"' },
   { title: "Corazón", artist: "Santana", year: 2014, comment: 'Latin rock, "Iron Lion Zion"', listened: true, genre: "rock" },
