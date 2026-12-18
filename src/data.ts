@@ -197,6 +197,7 @@ const data_lt_1940: MusicalPiece[] = [
 
   // 1920 +
   { title: "Album des 6", artist: "Le groupe des six (Auric, Durey, Honegger, Milhaud, Poulenc, Tailleferre)", year: 1920, fr: true },
+  { title: "Down Hearted Blues", artist: "Bessie Smith", year: 1923, genre: "blues", single: true },
   { title: "Carolina Shout", artist: "James P. Johnson", year: 1924, single: true, listened: true, genre: "jazz" },
   { title: "Chants d'Auvergne", artist: "Canteloube", year: 1924, fr: true, listened: true, genre: "classical" },
   { title: "Kinderstück pour piano", artist: "Webern", year: 1924 },
@@ -276,11 +277,13 @@ const data_1940s: MusicalPiece[] = [
   { title: "Quatuor pour la fin du Temps", artist: "Messiaen", year: 1940, fr: true, listened: true, genre: "classical" },
   { title: "The Nearness of You", artist: "Hoagy Carmichael, Glenn Miller", year: 1940, standard: true, genre: "jazz", listened: true },
   { title: "Pennsylvania 6-5000", artist: "Glenn Miller", year: 1940, standard: true, genre: "jazz", comment: 'muzak' },
+  { title: "How High the Moon", artist: "Morgan Lewis", year: 1940, standard: true, genre: "jazz" },
 
   { title: 'Take the "A" Train', artist: "Billy Strayhorn / Duke Ellington", year: 1941, genre: "jazz", listened: true, standard: true },
   { title: "I'm So Lonesome I Could Cry", artist: "Hank Williams and His Drifting Cowboys", year: 1941, single: true, listened: true, genre: "country" },
 
   { title: "A Night in Tunisia", artist: "Dizzie Gillespie", year: 1942, standard: true, genre: "jazz" },
+  { title: "White Christmas", artist: "Bing Crosby", year: 1942, single: true },
 
   { title: "'Round Midnight", artist: "Thelonious Monk", year: 1944, genre: "jazz", listened: true, standard: true },
   { title: "Midnight Symphony", artist: "Lester Young", year: 1944, genre: "jazz", standard: true, listened: true },
@@ -296,6 +299,7 @@ const data_1940s: MusicalPiece[] = [
   { title: "The Thundering Herds", artist: "Woody Herman", year: 1945, genre: "jazz", comment: 'Recorded between 1945 and 1947' },
   { title: "This Land Is Your Land", artist: "Woody Guthrie", year: 1945, listened: true, genre: "folk", single: true },
   { title: "Shaw 'Nuff", artist: "Dizzie Gillespie and his sextets and orchestra", year: 1945, genre: "jazz", comment: 'Compilation released in 1992, recorded in 1945 and 1946' },
+  { title: "Ko Ko", artist: "Charlie Parker", year: 1945, genre: "jazz", single: true },
 
   { title: "Yardbird Suite", artist: "Charlie Parker", year: 1946, genre: "jazz", standard: true, listened: true },
   { title: "Sonate pour piano n° 1", artist: "Pierre Boulez", year: 1946, genre: "classical", fr: true },
@@ -309,6 +313,7 @@ const data_1940s: MusicalPiece[] = [
   { title: "Nobody Loves Me / Everyday I Have the Blues", artist: "Memphis Slim", year: 1947, genre: "blues", standard: true, listened: true },
   { title: "Sonate pour piano n° 2", artist: "Pierre Boulez", year: 1947, genre: "classical", fr: true },
   { title: "Charlie Parker with Strings", artist: "Charlie Parker", year: 1947, genre: "jazz", comment: 'Compilation released in 1995, recorded between 1947 and 1952' },
+  { title: "Blue Moon of Kentucky", artist: "Bill Monroe and his Blue Grass Boys", year: 1947, single: true },
 
   { title: "The Anthology", artist: "Muddy Waters", year: 1948, comment: "Greatest hits album released in 2001, recorded from 1948 to 1972", genre: "blues" },
   { title: "Three O'Clock Blues / I'm Wild About You, Baby", artist: "Lowell Fulson", year: 1948, genre: "blues", single: true },
@@ -1676,6 +1681,8 @@ const data_1970s: MusicalPiece[] = [
   { title: "Year of the Cat", artist: "Al Stewart", year: 1976 },
   { title: "Interview", artist: "Gentle Giant", year: 1976 },
   { title: "Delicate and Jumpy", artist: "Fania All-Stars", year: 1976 },
+  { title: "Einstein on the Beach", artist: "Robert Wilson, Philip Glass", year: 1976 },
+  { title: "Fly Like an Eagle", artist: "Steve Miller Band", year: 1976 },
 
   { title: "Aja", artist: "Steely Dan", year: 1977, listened: true, fav: true, stars: 4, genre: "rock", comment: 'engineered by Roger Nichols, Bill Schnee, Elliott Scheiner, Al Schmitt. Mastered by Bernie Grundman' },
   { title: "Elegant Gypsy", artist: "Al Di Meola", year: 1977, genre: "fusion", listened: true, stars: 3, fav: true },
@@ -2377,6 +2384,8 @@ const data_1980s: MusicalPiece[] = [
   { title: "Scatology", artist: "Coil", year: 1984 },
   { title: "Body and Soul", artist: "Joe Jackson", year: 1984 },
   { title: "From the Hip", artist: "Section 25", year: 1984 },
+  { title: "La Di Da Di", artist: "Doug E. Fresh, MC Ricky D", year: 1984, single: true, comment: 'beatbox' },
+  { title: "I Feel For You", artist: "Chaka Khan", year: 1984 },
 
   { title: "Freaky Styley", artist: "Red Hot Chili Peppers", year: 1985, listened: true, genre: "funk", stars: 1, fav: true },
   { title: "Hounds of Love", artist: "Kate Bush", year: 1985, comment: '"Running Up That Hill"' },
@@ -5794,6 +5803,7 @@ const data_2020s: MusicalPiece[] = [
   { title: "Now and Then", artist: "The Beatles", year: 2023, single: true, listened: true, genre: "pop", stars: 1 },
   { title: "Unwind", artist: "Slun", year: 2023, single: true, listened: true, genre: "electro", fr: true },
   { title: "Unicorn", artist: "Gunship", year: 2023, listened: true, genre: "electro" },
+  { title: "Live at Wembley Stadium", artist: "Blur", year: 2023, live: true, listened: true, genre: "rock" },
   { title: "The Ballad of Darren", artist: "Blur", year: 2023, listened: true, genre: "pop" },
   { title: "Out In the Moonlight", artist: "Skyhill", year: 2023, listened: true, genre: "pop", comment: 'Dan Avidan again!' },
   { title: "Sleepwalking", artist: "xander.", year: 2023, listened: true, genre: "lofi", stars: 1 },
@@ -5885,7 +5895,6 @@ const data_2020s: MusicalPiece[] = [
   { title: "Vol. 1", artist: "Angine de Poitrine", year: 2024, listened: true, genre: "rock", stars: 1 },
   { title: "some ep", artist: "Deadmau5", year: 2024, ep: true, genre: "electro" },
   { title: "L'angle", artist: "Détroit", year: 2024, fr: true },
-  { title: "Live at Wembley Stadium", artist: "Blur", year: 2024, live: true, listened: true, genre: "rock" },
   { title: "DJ-KiCKS: DJ BORING", artist: "Various Artists", year: 2024 },
   { title: "DJ-KiCKS: Honey Dijon", artist: "Various Artists", year: 2024 },
   { title: "DJ-KiCKS: Steven Julien", artist: "Various Artists", year: 2024 },
